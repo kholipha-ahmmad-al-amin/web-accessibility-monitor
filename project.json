@@ -1,0 +1,17 @@
+{
+  "number": 501,
+  "name": "web-accessibility-monitor",
+  "title": "Web Accessibility Monitor",
+  "niche": "accessibility finding remediation",
+  "target_user": "frontend teams",
+  "primary_skill": "React accessibility",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "monitor a stream of records and surface threshold changes for accessibility finding remediation.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain web-accessibility addresses accessibility finding remediation; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 51,
+  "workflow_index": 1
+}
